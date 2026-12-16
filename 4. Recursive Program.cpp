@@ -1,4 +1,6 @@
-/*
+/*I HAVE IMPLEMENTED 4(a), 4(b), 4(c) and 4(d) on this file (Recursive Program.cpp)
+
+
  * Program: Recursive programs in C++
  *   (a) Sum of the first N natural numbers
  *   (b) Factorial of a number
